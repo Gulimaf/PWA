@@ -1,0 +1,13 @@
+{
+    "name" : "CylceTracker",
+    "short_name": "CT",
+    "description": "This PWA was created only for learning",
+    "start_url": "/",
+    "icons": [
+        {
+        "src": "icon-512.png",
+        "sizes": "512x512"
+        }
+    ],
+    "display": "standalone"
+}
